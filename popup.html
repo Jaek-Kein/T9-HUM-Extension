@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="popup.css" />
+    <title>HUM Extension</title>
+  </head>
+  <body>
+    <main class="popup-shell">
+      <header class="brand">
+        <h1 class="logo">HUM</h1>
+        <p class="tagline">Find your words in music</p>
+      </header>
+
+      <button id="captureBtn" class="capture-button" type="button">
+        <span class="capture-icon">&#9835;</span>
+        <span class="capture-label">Create Words From Music</span>
+      </button>
+
+      <button id="wordsBtn" class="words-button" type="button">
+        <span class="words-icon">&#128214;</span>
+        <span class="words-label">Collected Words</span>
+        <span class="words-arrow">&rsaquo;</span>
+      </button>
+
+      <p id="status" class="status" aria-live="polite"></p>
+    </main>
+
+    <script type="module" src="popup.js"></script>
+  </body>
+</html>

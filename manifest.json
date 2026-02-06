@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "HUM",
+  "version": "0.1.0",
+  "description": "Send currently playing YouTube Music metadata to HUM backend.",
+  "action": {
+    "default_title": "HUM",
+    "default_popup": "popup.html"
+  },
+  "permissions": ["tabs", "activeTab", "scripting", "storage"],
+  "host_permissions": [
+    "https://music.youtube.com/*",
+    "https://api.onewave.com/*",
+    "https://onewave-hackathon-backend.condev.workers.dev/*",
+    "https://onewave.com/*",
+    "https://2026-one-wave-t9-hum.vercel.app/*"
+  ],
+  "background": {
+    "service_worker": "src/background.js",
+    "type": "module"
+  }
+}
